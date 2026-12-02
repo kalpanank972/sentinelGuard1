@@ -1,0 +1,24 @@
+{
+  "best_model": "logreg",
+  "threshold": 0.8325993036427013,
+  "val_pr_auc": {
+    "logreg": 0.9159064663561995,
+    "random_forest": 0.9155334091196159,
+    "xgboost": 0.914416609833957
+  },
+  "test_roc_auc": 0.9290143647783098,
+  "test_pr_auc": 0.8250599114246824,
+  "fraud_recall": 0.8076923076923077,
+  "precision": 0.963302752293578,
+  "false_positive_rate": 0.00032336297493936947,
+  "confusion": {
+    "tn": 12366,
+    "fp": 4,
+    "fn": 25,
+    "tp": 105
+  },
+  "targets_met": {
+    "recall>0.80": true,
+    "fpr<0.05": true
+  }
+}
